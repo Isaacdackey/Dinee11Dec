@@ -6,11 +6,11 @@ const body = Barlow({ weight: ['300', '400', '500', '600'], subsets: ['latin'], 
 const display = Barlow_Condensed({ weight: ['600', '700', '800'], subsets: ['latin'], variable: '--font-display' });
 
 export const metadata = {
-  title: "Dîner d'Anniversaire – Mme Kadja Mireille | 60 ans, Une Vie en OR",
-  description: "Le menu, le livre d'or et les avis du dîner d'anniversaire des 60 ans de Mme Kadja Mireille – Kiki Traiteur.",
+  title: 'Dîner de Gala – 11 Décembre 2026 | Kiki Traiteur',
+  description: "Le menu, le livre d'or et les avis du Dîner de Gala du 11 Décembre 2026 – Kiki Traiteur.",
 };
 
-export const viewport = { width: 'device-width', initialScale: 1, themeColor: '#0b5d3b' };
+export const viewport = { width: 'device-width', initialScale: 1, themeColor: '#a64b2a' };
 
 export default function RootLayout({ children }) {
   return (
