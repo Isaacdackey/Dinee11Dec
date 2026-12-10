@@ -6,6 +6,7 @@ import Reveal from '@/components/Reveal';
 import VisitorTracker from '@/components/VisitorTracker';
 import TableBadge from '@/components/TableBadge';
 import HeroBackdrop from '@/components/HeroBackdrop';
+import SectionBackdrop from '@/components/SectionBackdrop';
 import MotionEngine from '@/components/MotionEngine';
 import MenuSection from '@/components/MenuSection';
 import Feedback from '@/components/Feedback';
@@ -36,14 +37,20 @@ export default function Home() {
       <MenuSection />
 
       <section id="avis" className={`${styles.section} ${styles.light}`}>
-        <Reveal className={styles.wrap}>
+        <SectionBackdrop />
+        <Sparkles className={styles.fw1} size={34} strokeWidth={1.5} aria-hidden="true" />
+        <Sparkles className={styles.fw2} size={34} strokeWidth={1.5} aria-hidden="true" />
+        <Reveal className={styles.wrap} style={{ position: 'relative', zIndex: 2 }}>
           <h2 className={styles.h2}>Votre avis</h2>
           <div data-tilt><Feedback /></div>
         </Reveal>
       </section>
 
       <section id="galerie" className={`${styles.section} ${styles.light}`}>
-        <Reveal className={styles.wrap}>
+        <SectionBackdrop />
+        <Sparkles className={styles.fw1} size={34} strokeWidth={1.5} aria-hidden="true" />
+        <Sparkles className={styles.fw2} size={34} strokeWidth={1.5} aria-hidden="true" />
+        <Reveal className={styles.wrap} style={{ position: 'relative', zIndex: 2 }}>
           <span className={styles.galleryIcon} aria-hidden="true"><Camera size={36} strokeWidth={1.6} /></span>
           <h2 className={styles.h2}>Livre d&apos;or photo</h2>
           <p className={styles.gallerySub}>Revivez les meilleurs moments. Touchez une photo pour l&apos;agrandir.</p>
