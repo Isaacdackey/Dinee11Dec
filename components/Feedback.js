@@ -46,7 +46,7 @@ export default function Feedback() {
         </div>
       ))}
       <textarea value={comment} onChange={(e) => setComment(e.target.value)} maxLength={1000}
-        placeholder="Un petit mot pour Mme Kadja Mireille ou pour Kiki Traiteur…" rows={4} />
+        placeholder="Un petit mot sur le Dîner de Gala ou pour Kiki Traiteur…" rows={4} />
       {state === 'missing' && <p className={styles.err}>Merci de noter les 3 critères.</p>}
       {state === 'error' && <p className={styles.err}>Oups, l'envoi a échoué. Réessayez.</p>}
       <button className={styles.btn} disabled={state === 'sending'}>{state === 'sending' ? 'Envoi…' : 'Envoyer mon avis'}</button>

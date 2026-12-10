@@ -26,13 +26,9 @@ export default function Home() {
         <Reveal className={styles.heroInner}>
           <Image className={styles.logo} src="/images/logo-kiki-noir.png" alt={`${EVENT.caterer} – ${EVENT.catererTagline}`} width={642} height={757} priority />
           <TableBadge />
-          <p className={styles.boxed}><em>Dîner</em> D&apos;ANNIVERSAIRE</p>
-          <p className={styles.mme}>Mme</p>
-          <h1 className={styles.name}>Kadja Mireille</h1>
-          <p className={styles.ribbon}>
-            <span className={styles.sixty}>{EVENT.age}<i>Ans</i></span>
-            <span className={styles.gold}>{EVENT.tagline}</span>
-          </p>
+          <p className={styles.boxed}><em>Dîner</em> DE GALA</p>
+          <h1 className={styles.name}>11 Décembre 2026</h1>
+          <a href={EVENT.catererLink} target="_blank" rel="noopener noreferrer" className={styles.gold} style={{ borderRadius: 999, textDecoration: 'none', marginTop: '.7rem', padding: '.65rem 1.6rem', fontSize: '1.15rem' }}>Découvrir Kiki</a>
           <a href="#menu" className={styles.cta}>Découvrir le menu ↓</a>
         </Reveal>
       </section>
@@ -55,17 +51,7 @@ export default function Home() {
         </Reveal>
       </section>
 
-      <section id="partner" className={`${styles.section} ${styles.partner}`}>
-        <Reveal className={styles.partnerInner}>
-          <Image className={styles.logoPartner} src="/images/logo-kiki-blanc.png" alt={`${EVENT.caterer} – ${EVENT.catererTagline}`} width={642} height={757} />
-          <div className={styles.menuPic} data-tilt>
-            <Image src="/images/table-design.jpg" alt="Cartes de table et menu du dîner" width={1080} height={1080} sizes="(max-width: 700px) 90vw, 420px" />
-          </div>
-          <a className={styles.btn} href={EVENT.catererLink} target="_blank" rel="noopener noreferrer">Découvrir notre carte</a>
-        </Reveal>
-      </section>
-
-      <footer className={styles.footer}><Wine size={16} strokeWidth={1.8} style={{ display: 'inline', verticalAlign: '-3px', marginRight: 6 }} aria-hidden="true" /> 60 ans · Une Vie en OR · {EVENT.caterer}</footer>
+      <footer className={styles.footer}><Wine size={16} strokeWidth={1.8} style={{ display: 'inline', verticalAlign: '-3px', marginRight: 6 }} aria-hidden="true" /> Dîner de Gala · 11 Décembre 2026 · {EVENT.caterer}</footer>
     </main>
   );
 }

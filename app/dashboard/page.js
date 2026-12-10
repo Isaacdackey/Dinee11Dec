@@ -107,7 +107,7 @@ export default function Dashboard() {
       <main className={styles.login}>
         <form onSubmit={login}>
           <h1>Dashboard</h1>
-          <p>Kiki Anniversaire · Accès admin</p>
+          <p>Dîner de Gala · Accès admin</p>
           <input type="password" value={pwd} onChange={(e) => { setPwd(e.target.value); setBad(false); }} placeholder="Mot de passe" autoFocus />
           {bad && <span className={styles.err}>Mot de passe incorrect</span>}
           <button>Entrer</button>
@@ -134,7 +134,7 @@ export default function Dashboard() {
 
   return (
     <main className={styles.page}>
-      <header><h1>Dashboard · Anniversaire Mme Kadja Mireille</h1><a href="/">← Site</a></header>
+      <header><h1>Dashboard · Dîner de Gala</h1><a href="/">← Site</a></header>
 
       <section className={styles.stats}>
         <div><b>{visitors}</b><span>Visiteurs</span></div>

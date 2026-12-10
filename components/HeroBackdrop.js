@@ -26,13 +26,13 @@ export default function HeroBackdrop() {
       offscreen.width = width;
       offscreen.height = height;
 
-      const fontSize = Math.min(width * 0.56, height * 0.72);
+      const fontSize = Math.min(width * 0.34, height * 0.48);
       offCtx.clearRect(0, 0, width, height);
       offCtx.fillStyle = '#ffffff';
       offCtx.textAlign = 'center';
       offCtx.textBaseline = 'middle';
       offCtx.font = `900 ${fontSize}px 'Barlow Condensed', 'Barlow', sans-serif`;
-      offCtx.fillText('60', width / 2, height * 0.5);
+      offCtx.fillText('GALA', width / 2, height * 0.5);
 
       const imageData = offCtx.getImageData(0, 0, width, height).data;
       const step = Math.max(5, Math.round(Math.min(width, height) / 145));

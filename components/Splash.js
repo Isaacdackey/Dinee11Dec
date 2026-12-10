@@ -28,8 +28,8 @@ export default function Splash() {
   return (
     <div className={styles.splash} aria-hidden="true" onClick={() => setVisible(false)}>
       <div className={styles.center}>
-        <span className={styles.age}>60</span>
-        <span className={styles.ans}>Ans</span>
+        <span className={styles.age}>GALA</span>
+        <span className={styles.ans}>2026</span>
       </div>
       {parts.map(({ Icon, ...p }, i) => (
         <span key={i} className={styles.p}
