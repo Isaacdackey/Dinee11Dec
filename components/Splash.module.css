@@ -1,0 +1,21 @@
+.splash {
+  position: fixed; inset: 0; z-index: 1000; display: grid; place-items: center;
+  background: radial-gradient(circle at center, var(--green) 0%, var(--green-deep) 60%, var(--black) 100%);
+  perspective: 800px; overflow: hidden;
+  animation: fadeOut .8s ease 2.4s forwards;
+}
+.center { display: flex; align-items: baseline; gap: .4rem; color: #fff; text-shadow: 0 0 30px rgba(255,255,255,.45); animation: pop 1s ease both; }
+.age { font-family: var(--font-display); font-weight: 800; font-size: clamp(5rem, 24vw, 11rem); line-height: 1; }
+.ans { font-family: var(--font-script); font-size: clamp(2.2rem, 10vw, 4.5rem); }
+.p {
+  position: absolute; top: 50%; left: 50%; font-size: calc(var(--s) * 1.4rem); opacity: 0;
+  animation: explode 2.2s cubic-bezier(.15,.8,.3,1) forwards;
+}
+@keyframes explode {
+  0%   { opacity: 0; transform: translate(-50%,-50%) translate3d(0,0,0) scale(.2); }
+  15%  { opacity: 1; }
+  80%  { opacity: 1; }
+  100% { opacity: 0; transform: translate(-50%,-50%) translate3d(var(--x), var(--y), var(--z)) scale(1.4) rotate(40deg); }
+}
+@keyframes pop { from { transform: scale(.4); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+@keyframes fadeOut { to { opacity: 0; visibility: hidden; } }

@@ -1,0 +1,34 @@
+:root {
+  --green: #a64b2a; /* terracotta principal */
+  --green-deep: #7a3219; /* terracotta profond */
+  --gold: #c8a24b; /* doré champagne */
+  --gold-soft: #f3e5c8; /* beige doré lumineux */
+  --black: #1a120e; /* brun-noir espresso chaud */
+  --ivory: #f6efe6; /* beige lin chaleureux */
+  --bordeaux: #8c2d19; /* terre cuite foncé (erreurs) */
+  --font-script: 'Great Vibes', cursive;
+  --font-body: 'Barlow', system-ui, sans-serif;
+  --font-display: 'Barlow Condensed', 'Barlow', sans-serif;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font-body);
+  background: var(--ivory);
+  color: var(--black);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+button { font-family: inherit; cursor: pointer; }
+a { color: inherit; }
+
+/* Animation "Waouh" : apparition en zoom depuis l'arrière-plan */
+@keyframes wowScaleIn {
+  from { opacity: 0; transform: perspective(900px) translateZ(-220px) scale(.85); }
+  to   { opacity: 1; transform: perspective(900px) translateZ(0) scale(1); }
+}
+.wow { opacity: 0; }
+.wow.in { animation: wowScaleIn .9s cubic-bezier(.2,.8,.2,1) forwards; }
+@media (prefers-reduced-motion: reduce) {
+  .wow, .wow.in { animation: none; opacity: 1; }
+}
