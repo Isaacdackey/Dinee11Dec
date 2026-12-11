@@ -32,7 +32,7 @@ export default function HeroBackdrop() {
       offCtx.textAlign = 'center';
       offCtx.textBaseline = 'middle';
       offCtx.font = `900 ${fontSize}px 'Barlow Condensed', 'Barlow', sans-serif`;
-      offCtx.fillText('GALA', width / 2, height * 0.5);
+      offCtx.fillText('MIFA', width / 2, height * 0.5);
 
       const imageData = offCtx.getImageData(0, 0, width, height).data;
       const step = Math.max(5, Math.round(Math.min(width, height) / 145));

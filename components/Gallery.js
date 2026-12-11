@@ -57,6 +57,7 @@ export default function Gallery() {
           </figure>
         ))}
       </div>
+      {view.length > 1 && <p className={styles.scrollHint}>← Glissez pour voir les photos →</p>}
       {pages > 1 && (
         <div className={styles.pager}>
           <button disabled={page === 0} onClick={() => setPage(page - 1)}>‹</button>

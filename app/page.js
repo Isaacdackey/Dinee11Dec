@@ -27,7 +27,7 @@ export default function Home() {
         <Reveal className={styles.heroInner}>
           <Image className={styles.logo} src="/images/logo-kiki-noir.png" alt={`${EVENT.caterer} – ${EVENT.catererTagline}`} width={642} height={757} priority />
           <TableBadge />
-          <p className={styles.boxed}><em>Dîner</em> DE GALA</p>
+          <p className={styles.boxed}><em>Dîner</em> DES COUPLES</p>
           <h1 className={styles.name}>11 Décembre 2026</h1>
           <a href={EVENT.catererLink} target="_blank" rel="noopener noreferrer" className={styles.gold} style={{ borderRadius: 999, textDecoration: 'none', marginTop: '.7rem', padding: '.65rem 1.6rem', fontSize: '1.15rem' }}>Découvrir Kiki</a>
           <a href="#menu" className={styles.cta}>Découvrir le menu ↓</a>
@@ -50,7 +50,7 @@ export default function Home() {
         <SectionBackdrop />
         <Sparkles className={styles.fw1} size={34} strokeWidth={1.5} aria-hidden="true" />
         <Sparkles className={styles.fw2} size={34} strokeWidth={1.5} aria-hidden="true" />
-        <Reveal className={styles.wrap} style={{ position: 'relative', zIndex: 2 }}>
+        <Reveal className={styles.wrap} style={{ position: 'relative', zIndex: 2, maxWidth: 'min(94vw, 1080px)' }}>
           <span className={styles.galleryIcon} aria-hidden="true"><Camera size={36} strokeWidth={1.6} /></span>
           <h2 className={styles.h2}>Livre d&apos;or photo</h2>
           <p className={styles.gallerySub}>Revivez les meilleurs moments. Touchez une photo pour l&apos;agrandir.</p>
@@ -58,7 +58,7 @@ export default function Home() {
         </Reveal>
       </section>
 
-      <footer className={styles.footer}><Wine size={16} strokeWidth={1.8} style={{ display: 'inline', verticalAlign: '-3px', marginRight: 6 }} aria-hidden="true" /> Dîner de Gala · 11 Décembre 2026 · {EVENT.caterer}</footer>
+      <footer className={styles.footer}><Wine size={16} strokeWidth={1.8} style={{ display: 'inline', verticalAlign: '-3px', marginRight: 6 }} aria-hidden="true" /> Dîner des Couples · MIFA 2026 · 11 Décembre 2026 · {EVENT.caterer}</footer>
     </main>
   );
 }

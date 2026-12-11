@@ -92,12 +92,16 @@
 .emptyBox:hover { transform: translateY(-4px); border-color: var(--gold); }
 .emptyIcon { font-size: 2.6rem; line-height: 1; color: var(--green); animation: floatSlow 3.6s ease-in-out infinite; }
 .emptyText { color: var(--green); font-size: 1.05rem; font-weight: 500; }
-.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: .4rem; }
-.grid figure { position: relative; aspect-ratio: 1; overflow: hidden; border-radius: 10px; background: #e8ddd0; }
-.grid img { width: 100%; height: 100%; object-fit: cover; cursor: zoom-in; transition: transform .4s; }
-.grid figure:hover img { transform: scale(1.08); }
-.dl { position: absolute; right: 6px; bottom: 6px; background: rgba(26,18,14,.72); color: #f3e5c8; border: 1px solid rgba(200,162,75,.45); border-radius: 50%; width: 32px; height: 32px; display: grid; place-items: center; backdrop-filter: blur(4px); transition: transform .2s, background .2s; }
-.dl:hover { transform: scale(1.1); background: var(--green); }
+.grid { display: flex; flex-wrap: nowrap; justify-content: flex-start; gap: 1.1rem; overflow-x: auto; padding: .8rem .5rem 1.2rem; scroll-behavior: smooth; }
+.grid figure { position: relative; flex: 0 0 auto; width: clamp(190px, 24vw, 240px); aspect-ratio: 4 / 5; padding: 6px; border-radius: 16px; background: #fffdf9; border: 1px solid rgba(200,162,75,.45); box-shadow: 0 14px 34px rgba(122,50,25,.14); overflow: hidden; transition: transform .32s cubic-bezier(.22,1,.36,1), box-shadow .32s, border-color .32s; }
+.grid figure:hover { transform: translateY(-6px) scale(1.02); box-shadow: 0 22px 44px rgba(122,50,25,.22), 0 0 0 1px rgba(200,162,75,.6); border-color: var(--gold); }
+.grid img { width: 100%; height: 100%; object-fit: cover; border-radius: 11px; cursor: zoom-in; transition: transform .45s cubic-bezier(.22,1,.36,1); }
+.grid figure:hover img { transform: scale(1.05); }
+.dl { position: absolute; right: 12px; bottom: 12px; background: rgba(26,18,14,.72); color: #f3e5c8; border: 1px solid rgba(200,162,75,.5); border-radius: 50%; width: 34px; height: 34px; display: grid; place-items: center; backdrop-filter: blur(6px); transition: transform .2s, background .2s; }
+.dl:hover { transform: scale(1.12); background: var(--green); }
+.scrollHint { display: none; margin-top: .5rem; font-size: .86rem; font-weight: 500; color: var(--green); letter-spacing: .02em; opacity: .85; animation: hintSlide 2.2s ease-in-out infinite; }
+@keyframes hintSlide { 0%, 100% { transform: translateX(0); opacity: .7; } 50% { transform: translateX(5px); opacity: 1; } }
+@media (max-width: 768px) { .scrollHint { display: block; } }
 .pager { display: flex; justify-content: center; align-items: center; gap: 1rem; margin-top: 1rem; }
 .pager button { background: var(--green); color: #fff; border: 0; border-radius: 50%; width: 38px; height: 38px; font-size: 1.3rem; }
 .pager button:disabled { opacity: .35; }

@@ -1,9 +1,9 @@
 'use client';
 import { useEffect, useState } from 'react';
-import { Cake, PartyPopper, Wine, Sparkles, Gift, Crown, Star } from 'lucide-react';
+import { Utensils, Wine, Sparkles, Heart, ChefHat, Star } from 'lucide-react';
 import styles from './Splash.module.css';
 
-const ICONS = [Cake, PartyPopper, Wine, Sparkles, Gift, Crown, Star];
+const ICONS = [Utensils, Wine, Sparkles, Heart, ChefHat, Star];
 
 export default function Splash() {
   const [visible, setVisible] = useState(true);
@@ -28,7 +28,7 @@ export default function Splash() {
   return (
     <div className={styles.splash} aria-hidden="true" onClick={() => setVisible(false)}>
       <div className={styles.center}>
-        <span className={styles.age}>GALA</span>
+        <span className={styles.age}>MIFA</span>
         <span className={styles.ans}>2026</span>
       </div>
       {parts.map(({ Icon, ...p }, i) => (

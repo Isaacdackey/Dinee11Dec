@@ -1,6 +1,6 @@
 'use client';
 import { useState } from 'react';
-import { PartyPopper } from 'lucide-react';
+import { Heart } from 'lucide-react';
 import { supabase, T_FEEDBACKS } from '@/lib/supabase';
 import styles from '@/app/page.module.css';
 
@@ -35,7 +35,7 @@ export default function Feedback() {
   }
 
   if (state === 'done') {
-    return <div className={styles.card}><p className={styles.thanks}>Merci infiniment ! <PartyPopper size={20} strokeWidth={2} style={{ display: 'inline', verticalAlign: '-3px', color: 'var(--gold)' }} aria-hidden="true" /><br />Votre avis a bien été enregistré.</p></div>;
+    return <div className={styles.card}><p className={styles.thanks}>Merci infiniment ! <Heart size={20} strokeWidth={2} style={{ display: 'inline', verticalAlign: '-3px', color: 'var(--gold)' }} aria-hidden="true" /><br />Votre avis a bien été enregistré.</p></div>;
   }
   return (
     <form className={styles.card} onSubmit={submit}>
@@ -46,7 +46,7 @@ export default function Feedback() {
         </div>
       ))}
       <textarea value={comment} onChange={(e) => setComment(e.target.value)} maxLength={1000}
-        placeholder="Un petit mot sur le Dîner de Gala ou pour Kiki Traiteur…" rows={4} />
+        placeholder="Un petit mot sur le Dîner des Couples ou pour Kiki Traiteur…" rows={4} />
       {state === 'missing' && <p className={styles.err}>Merci de noter les 3 critères.</p>}
       {state === 'error' && <p className={styles.err}>Oups, l'envoi a échoué. Réessayez.</p>}
       <button className={styles.btn} disabled={state === 'sending'}>{state === 'sending' ? 'Envoi…' : 'Envoyer mon avis'}</button>

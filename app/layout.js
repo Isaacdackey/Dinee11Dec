@@ -6,8 +6,8 @@ const body = Barlow({ weight: ['300', '400', '500', '600'], subsets: ['latin'], 
 const display = Barlow_Condensed({ weight: ['600', '700', '800'], subsets: ['latin'], variable: '--font-display' });
 
 export const metadata = {
-  title: 'Dîner de Gala – 11 Décembre 2026 | Kiki Traiteur',
-  description: "Le menu, le livre d'or et les avis du Dîner de Gala du 11 Décembre 2026 – Kiki Traiteur.",
+  title: 'Dîner des Couples – MIFA 2026 | Kiki Traiteur',
+  description: "Le menu, le livre d'or et les avis du Dîner des Couples – MIFA 2026 (11 Décembre 2026) – Kiki Traiteur.",
 };
 
 export const viewport = { width: 'device-width', initialScale: 1, themeColor: '#a64b2a' };
