@@ -25,7 +25,11 @@ export default function Home() {
         <Sparkles className={styles.fw1} size={42} strokeWidth={1.5} aria-hidden="true" />
         <Sparkles className={styles.fw2} size={42} strokeWidth={1.5} aria-hidden="true" />
         <Reveal className={styles.heroInner}>
-          <Image className={styles.logo} src="/images/logo-kiki-noir.png" alt={`${EVENT.caterer} – ${EVENT.catererTagline}`} width={642} height={757} priority />
+          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '1.2rem', flexWrap: 'wrap', marginTop: '-6.5rem' }}>
+            <Image className={styles.logo} src="/images/logo-kiki-noir.png" alt={`${EVENT.caterer} – ${EVENT.catererTagline}`} width={642} height={757} priority />
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/images/logo-mifa-noir.png" alt="MIFA - Ministère des Familles" style={{ width: 'clamp(115px, 32vw, 175px)', height: 'auto', mixBlendMode: 'multiply' }} />
+          </div>
           <TableBadge />
           <p className={styles.boxed}><em>Dîner</em> DES COUPLES</p>
           <h1 className={styles.name}>11 Décembre 2026</h1>

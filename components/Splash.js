@@ -28,8 +28,12 @@ export default function Splash() {
   return (
     <div className={styles.splash} aria-hidden="true" onClick={() => setVisible(false)}>
       <div className={styles.center}>
-        <span className={styles.age}>MIFA</span>
-        <span className={styles.ans}>2026</span>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src="/images/logo-mifa-blanc.png"
+          alt="MIFA - Ministère des Familles"
+          style={{ width: 'min(72vw, 340px)', height: 'auto', mixBlendMode: 'screen', filter: 'drop-shadow(0 0 24px rgba(255,255,255,0.35))' }}
+        />
       </div>
       {parts.map(({ Icon, ...p }, i) => (
         <span key={i} className={styles.p}
